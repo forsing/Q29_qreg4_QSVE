@@ -85,7 +85,7 @@ except ImportError:
 # =========================
 # Konfiguracija
 # =========================
-CSV_PATH = Path("/Users/4c/Desktop/GHQ/data/loto7hh_4600_k31.csv")
+CSV_PATH = Path("/data/loto7hh_4600_k31.csv")
 N_NUMBERS = 7
 N_MAX = 39
 
@@ -427,7 +427,7 @@ BEST hparam: n_phase= 5 | α_tik (Tikhonov): 0.2 | C (skaler): 0.380033 | P(anc=
   α_tik=0.100  P(post)=0.024421  cos=0.637982  NEXT=(2, 5, 7, 8, 10, 13, 15)
   α_tik=0.200  P(post)=0.077729  cos=0.638088  NEXT=(2, 5, 7, 8, 10, 13, 15)
 --- glavna predikcija (QSVE Tikhonov pseudo-inverz A⁺·b) ---
-predikcija NEXT: (2, 5, 7, 8, 10, 13, 15)
+predikcija NEXT: (2, 5, x, y, z, 13, 15)
 """
 
 
